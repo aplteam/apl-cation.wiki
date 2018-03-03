@@ -5,6 +5,7 @@
 |Fire \*            | Yes | No  | No  | Search and Replace tool on workspace level |
 |[Launchy]         | Yes | n/a | n/a | Launch an instance of Dyalog APL/W |
 |[LogDog]          | Yes | No  | No  | Watch a (constantly changing) log file. |
+|[Markdown2Help]   | Yes | No | No  | CHM-like functionality implemented in Dyalog|
 
 * \* means not available yet (read: in the process of being converting from the APL wiki to GitHub).
 * "No" means that the application could run under that OS but has not been extended to do so yet.
@@ -16,3 +17,4 @@
 [Launchy]: https://github.com/aplteam/Launchy
 [LogDog]: https://github.com/aplteam/LogDog
 [Fire]: https://github.com/aplteam/Fire
+[Markdown2Help]: https://github.com/aplteam/Markdown2Help
