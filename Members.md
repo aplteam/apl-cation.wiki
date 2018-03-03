@@ -1,0 +1,18 @@
+|Name              | Win | Lin | Mac | Description                                                                |
+|------------------|-----|-----|-----|----------------------------------------------------------------------------|
+|CompareSimple \*   | Yes | No  | No  | Compare fns, operators, scripts, scripted namespaces and files     |
+|Compare \*         | Yes | No  | No  | Ads powerful tool like "Merge" to `CompareSimple` |
+|Fire \*            | Yes | No  | No  | Search and Replace tool on workspace level |
+|[Launchy]         | Yes | n/a | n/a | Launch an instance of Dyalog APL/W |
+|[LogDog]          | Yes | No  | No  | Watch a (constantly changing) log file. |
+
+* \* means not available yet (read: in the process of being converting from the APL wiki to GitHub).
+* "No" means that the application could run under that OS but has not been extended to do so yet.
+* "n/a" means that there is no point to make that application available under the OS, usually for technical reasons.
+
+
+[CompareSimple]: https://github.com/aplteam/CompareSimple
+[Compare]: https://github.com/aplteam/Compare
+[Launchy]: https://github.com/aplteam/Launchy
+[LogDog]: https://github.com/aplteam/LogDog
+[Fire]: https://github.com/aplteam/Fire
