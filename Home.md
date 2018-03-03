@@ -9,6 +9,8 @@ Note that prior to 2018-02 those applications have been part of the [APLTree lib
 They are now independent from the APLTree project while APLTree is now a pure library for Dyalog APL.
 
 
+## Downloads 
+
 You can of course download or clone any project from it's own project page on GitHub, but you can also use http://download.aplwiki.com/ for this. The page is also accessible via FTP.
 
 
