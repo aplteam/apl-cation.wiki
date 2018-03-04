@@ -1,8 +1,8 @@
 |Name              | Win | Lin | Mac | Description                                                                |
 |------------------|-----|-----|-----|----------------------------------------------------------------------------|
-|CompareSimple \*   | Yes | &mdash;  | &mdash;  | Compare fns, operators, scripts, scripted namespaces and files     |
-|Compare \*         | Yes | &mdash;  | &mdash;  | Ads powerful tool like "Merge" to `CompareSimple` |
-|Fire \*            | Yes | No  | No  | Search and Replace tool on workspace level |
+|[CompareSimple]   | Yes | &mdash;  | &mdash;  | Compare fns, operators, scripts, scripted namespaces and files     |
+|[Compare]         | Yes | &mdash;  | &mdash;  | Ads powerful tool like "Merge" to `CompareSimple` |
+|[Fire]            | Yes | No  | No  | Search and Replace tool on workspace level |
 |[Launchy]         | Yes | n/a | n/a | Launch an instance of Dyalog APL/W |
 |[LogDog]          | Yes | &mdash;  | &mdash;  | Watch a (constantly changing) log file |
 |[Markdown2Help]   | Yes | &mdash; | &mdash;  | CHM-like functionality implemented in Dyalog|
