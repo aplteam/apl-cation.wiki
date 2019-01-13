@@ -9,8 +9,7 @@ Note that prior to 2018-02 some of those applications have been part of the [APL
 
 ## Downloads 
 
-You can of course download or clone any project from it's own project page on GitHub, but you can also use https://download.aplwiki.com/ for this. The page is also accessible via FTP.
-
+You can download or clone any project from it's own project page on GitHub. The page https://download.aplwiki.com/ is now retired.
 
 ## Supported platforms
 
