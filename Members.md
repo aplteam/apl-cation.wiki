@@ -22,7 +22,7 @@
 [Launchy]: https://github.com/aplteam/Launchy
 [LogDog]: https://github.com/aplteam/LogDog
 [Fire]: https://github.com/aplteam/Fire
-[Markdown2Help]: https://github.com/aplteam/Markdown2Help
+[Laguntza]: https://github.com/aplteam/Laguntza
 [Markdown2HTML]: https://github.com/aplteam/Markdown2HTML
 [Meddy]: https://github.com/aplteam/Meddy
 
