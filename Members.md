@@ -1,7 +1,5 @@
 | Name              | Win | Lin       | Mac      | Description                                                    |
 |:------------------|:----|:----------|:---------|:---------------------------------------------------------------|
-| [CompareSimple]   | Yes | &mdash;   | &mdash;  | Compare fns, operators, scripts, scripted namespaces and files |
-| [Compare]         | Yes | &mdash;   | &mdash;  | Adds powerful tools like "Merge" to `CompareSimple` |
 | [CodeBrowser]     | Yes | Mostly    | Mostly   | Creates a single stand-alone HTML page from APL code. Ideal for code reviewing. (1)|
 | [Fire]            | Yes | No        | No       | Search and Replace tool for workspaces |
 | [Launchy]         | Yes | n/a       | n/a      | Launch an instance of Dyalog APL/W |
