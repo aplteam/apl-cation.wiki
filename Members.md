@@ -5,7 +5,6 @@
 | [Launchy]         | Yes | n/a       | n/a      | Launch an instance of Dyalog APL/W |
 | [LogDog]          | Yes | &mdash;   | &mdash;  | Watch a (constantly changing) log file |
 | [Laguntza]        | Yes | &mdash;   | &mdash;  | CHM-like functionality implemented in Dyalog|
-| [Markdown2HTML]   | Yes | Yes       | Yes      | Convert markdown file(s) into HTML file(s)|
 | [Meddy]           | Yes | &mdash;   | &mdash;  | Markdown editor that uses [MarkAPL] as converter |
 
 * "No" means that the application could run under that OS but has not been extended to do so yet.
