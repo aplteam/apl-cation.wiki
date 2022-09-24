@@ -2,9 +2,11 @@
 |:------------------|:----|:----------|:---------|:---------------------------------------------------------------|
 | [CodeBrowser]     | Yes | Mostly    | Mostly   | Creates a single stand-alone HTML page from APL code. Ideal for code reviewing. (1)|
 | [Fire]            | Yes | No        | No       | Search and Replace tool for workspaces |
+| [Inno]            | Yes | n/a       | n/a      | Run the Inno Setup compiler on a particular script in order to create a setup.exe|
 | [Launchy]         | Yes | n/a       | n/a      | Launch an instance of Dyalog APL/W |
 | [LogDog]          | Yes | &mdash;   | &mdash;  | Watch a (constantly changing) log file |
 | [Laguntza]        | Yes | &mdash;   | &mdash;  | CHM-like functionality implemented in Dyalog|
+| [MakeHelpers]     | Yes | Yes       | Yes      | Collections of helpers for creating a package or an application, or something in between |
 | [Meddy]           | Yes | &mdash;   | &mdash;  | Markdown editor that uses [MarkAPL] as converter |
 
 * "No" means that the application could run under that OS but has not been extended to do so yet.
